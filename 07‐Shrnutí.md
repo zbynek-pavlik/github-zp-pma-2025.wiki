@@ -1,4 +1,4 @@
-# Conclusion – Shrnutí
+# Shrnutí
 
 Cílem tohoto tutorialu bylo přiblížit proces vývoje multiplatformní mobilní aplikace s využitím technologie React Native a frameworku Expo, a to na konkrétním semestrálním projektu z předmětu Programování mobilních aplikací. Tutorial se nezaměřoval pouze na teoretický popis použitých technologií, ale především na jejich praktickou implementaci v reálné aplikaci propojené s vlastním REST backendem.
 
