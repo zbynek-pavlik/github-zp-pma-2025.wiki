@@ -20,7 +20,7 @@ Pro spuštění celého projektu je nutné mít nainstalovány následující n�
 ### Backend
 - **JDK 17+**
 - **Maven**
-- **IDE** (doporučuji IntelliJ IDEA)
+- **IDE** (IntelliJ IDEA)
 
 ### Databáze
 - **PostgreSQL**
