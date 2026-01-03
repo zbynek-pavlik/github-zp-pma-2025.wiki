@@ -32,10 +32,10 @@ Pro spuštění celého projektu je nutné mít nainstalovány následující n�
 * PostgreSQL 17.6
 * rozšíření PostGIS verze 3.6
 
-1.2 po nainstalování je potřeba si vytvořit novou databázi v PostgreSQL s názvem pma_project (lze vytvořit v nějakém databázovém nástroji (pgAdmin nebo Dbeaver).
+1.2 Po nainstalování je potřeba si vytvořit novou databázi v PostgreSQL s názvem pma_project (lze vytvořit v nějakém databázovém nástroji (pgAdmin nebo Dbeaver)).
 
 ## 2. Instalace a nastavení backendu
-2.1 Backend je napsán v jave ve frameworku spring boot -> proto bych doporucil si otevrit projekt v rámci vývojového prostředí IntelliJ IDEA, pro spusteni spring bootu by mela stacit edice ktera je zdarma, pripadne pouzit jine vyvojove prostredi (napriklad VS code), nemělo by to vadit, ale já jsem používal IntelliJ IDEA.
+2.1 Backend je napsán v jave ve frameworku spring boot -> proto bych doporučil si otevřít projekt v rámci vývojového prostředí IntelliJ IDEA, pro spuštění spring bootu by měla stačit edice která je zdarma, případně použít jiné vývojové prostředí (napriklad VS code), nemělo by to vadit, ale já jsem používal IntelliJ IDEA.
 
 2.2 Naklonovat repozitář https://github.com/zbynek-pavlik/pma-projekt-be
 
@@ -73,13 +73,13 @@ spring.datasource.username=postgres
 spring.datasource.password=root
 ```
 spring.datasource.url - Tato část konfigurace definuje připojení k databázi PostgreSQL. Aplikace se připojuje
-k databázi pma_project běžící lokálně na standardním portu 5432. Pokud jste provedli standardtní instalaci a vytvořili databázi s názvem pma_project, tak by mělo vše fungovat validně a nic není potřeba měnit
+k databázi pma_project běžící lokálně na standardním portu 5432. Pokud jste provedli standardní instalaci a vytvořili databázi s názvem pma_project, tak by mělo vše fungovat validně a nic není potřeba měnit
 
-spring.datasource.username - zde se nastavuje uzivatelske jmeno pro pripojeni k databázi, já mám username postgres, pokud máte jiné je potřeba změnit, jinak se aplikace nespustí
+spring.datasource.username - zde se nastavuje uživatélské jméno pro připoojení k databázi, já mám username postgres, pokud máte jiné je potřeba změnit, jinak se aplikace nespustí
 
 spring.datasource.password= zde se nastavuje heslo pro pro pripojeni k databázi, já mám password root, pokud máte jiné je potřeba změnit, jinak se aplikace nespustí
 
-Takto by konfigurace pro spusteni mela stacit.
+Takto by konfigurace pro spuštění měla stačit.
 
 2.4 Následně se může backend spustit ve třídě PmaProjectApplication pomocí metody public static void main
 
@@ -110,23 +110,38 @@ Automaticky by měla proběhnout databázová migrace pomocí flyway a backend a
 
 3.2 otevřít projekt ve vývojovém prostředí
 
-3.3 otevrit terminal v projektove slozce a zadat prikaz: npm install
+3.3 otevřít terminál v projektové slozče a zadat příkaz: npm install
 
 3.4 Frontendová aplikace komunikuje s backendem prostřednictvím REST API. Adresa backendu je definována pomocí proměnné prostředí.
 
-V kořenovém adresáři frontendového projektu je proto nutno vytvořit soubor .env do kteréhoje potřeba vložit proměnná:
+V kořenovém adresáři frontendového projektu je nutné vytvořit soubor `.env`, do kterého se vloží proměnné prostředí používané aplikací.
 
 ```text
 EXPO_PUBLIC_API_BASE_URL=http://ipv4:8080
 EXPO_PUBLIC_API_URL=http://ipv4:8080/api
 ```
 
-za ipv4 je potreba vlozit hodnotu ipv4 adresy pocitace v internetové síti na kterem je spusten backend aplikace. Je to z důvodu aby pak aplikace, kterou si pustíme na telefonu pres expo go komunikovala s backendem.
-(ip adresa se da zjistit na windows například pomocí příkazu ipconfig který spustíme v terminálu na počítači)
+Hodnota <ipv4> musí být nahrazena IPv4 adresou počítače v lokální síti, na kterém je spuštěna backendová aplikace.
 
-3.5 spusti aplikaci s prikazem npx expo start
+Toto nastavení je nezbytné z důvodu komunikace mobilní aplikace spuštěné na fyzickém zařízení (např. prostřednictvím Expo Go) s backendem běžícím
+na jiném zařízení v síti. Použití localhost by v tomto případě nefungovalo, protože mobilní zařízení má vlastní síťové rozhraní.
 
-v terminalu by se mel zobrazit qr kod ktery kdyz nacteme pomoci telefonu a otevreme ho v aplikaci expo go, tak bychom se meli pres telefon napojit na frontend aplikace (je potřeba aby telefon i pocitac s aplikaci byly oba dva pripojeny ke stejne internetove siti)
+IPv4 adresu počítače lze ve Windows zjistit například pomocí příkazu: ipconfig
+
+Příkaz se spustí v příkazovém řádku nebo terminálu a výsledná hodnota IPv4 adresy se následně použije v konfiguračním souboru .env.
+
+3.5 Spuštění frontendové aplikace
+Frontendovou část aplikace lze spustit pomocí následujícího příkazu: npx expo start
+
+Po spuštění vývojového serveru se v terminálu zobrazí QR kód. Tento kód lze
+naskenovat pomocí mobilního telefonu a otevřít v aplikaci Expo Go.
+
+Po úspěšném načtení QR kódu se mobilní zařízení připojí k běžící frontendové
+aplikaci. Pro správnou funkčnost je nutné, aby mobilní telefon i počítač,
+na kterém je aplikace spuštěna, byly připojeny ke stejné lokální síti.
+
+Tímto způsobem je možné aplikaci spustit a testovat přímo na fyzickém
+mobilním zařízení.
 
 
 
