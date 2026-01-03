@@ -36,7 +36,9 @@ Pro spuštění celého projektu je nutné mít nainstalovány následující n�
 
 ## 2. Instalace a nastavení backendu
 2.1 Backend je napsán v jave ve frameworku spring boot -> proto bych doporucil si otevrit projekt v rámci vývojového prostředí IntelliJ IDEA, pro spusteni spring bootu by mela stacit edice ktera je zdarma, pripadne pouzit jine vyvojove prostredi (napriklad VS code), nemělo by to vadit, ale já jsem používal IntelliJ IDEA.
+
 2.2 Naklonovat repozitář https://github.com/zbynek-pavlik/pma-projekt-be
+
 2.3 Po naklonování projektu bude potřeba upravit konfiguraci projektu v souboru `application.properties`
 
 ## Ukázka konfiguračního souboru `application.properties`
@@ -103,14 +105,19 @@ která se vykoná při jejím spuštění.
 Automaticky by měla proběhnout databázová migrace pomocí flyway a backend aplikace se spustí.
 
 ## 3. Instalace a nastavení frontendu
+
 3.1 naklonovat repozitář https://github.com/zbynek-pavlik/pma-projekt-fe
+
 3.2 otevřít projekt ve vývojovém prostředí
+
 3.3 otevrit terminal v projektove slozce a zadat prikaz: npm install
+
 3.4 Frontendová aplikace komunikuje s backendem prostřednictvím REST API. Adresa backendu je definována pomocí proměnné prostředí.
 
 V kořenovém adresáři frontendového projektu je proto nutno vytvořit soubor .env do kteréhoje potřeba vložit proměnná:
 
 ```text
+EXPO_PUBLIC_API_BASE_URL=http://ipv4:8080
 EXPO_PUBLIC_API_URL=http://ipv4:8080/api
 ```
 
