@@ -29,8 +29,8 @@ Pro spuštění celého projektu je nutné mít nainstalovány následující n�
 
 ## 1. Instalace a nastavení databáze
 1.1 Je potřeba nainstalovat:
-PostgreSQL 17.6
-rozšíření PostGIS verze 3.6
+* PostgreSQL 17.6
+* rozšíření PostGIS verze 3.6
 
 1.2 po nainstalování je potřeba si vytvořit novou databázi v PostgreSQL s názvem pma_project (lze vytvořit v nějakém databázovém nástroji (pgAdmin nebo Dbeaver).
 
