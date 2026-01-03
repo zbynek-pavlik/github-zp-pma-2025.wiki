@@ -8,7 +8,9 @@ s využitím frameworku Expo a její propojení s REST backendem.
 
 ## Obsah
 - Úvod do problematiky
-- Architektura aplikace
-- Navigace a stav aplikace
+- Navigace
+- Stav aplikace
 - Komunikace s backendem
+- Formuláře
+- Uživatelské rozhrání
 - Praktické ukázky kódu
