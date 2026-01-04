@@ -108,7 +108,7 @@ Typickými prvky filtračních formulářů jsou:
 
 Hodnoty filtrů jsou následně předány jako parametry HTTP požadavku.
 
-##Uživatelská zkušenost (UX) při práci s formuláři
+## Uživatelská zkušenost (UX) při práci s formuláři
 
 Při návrhu formulářů je kladen důraz na uživatelskou přívětivost:
 
