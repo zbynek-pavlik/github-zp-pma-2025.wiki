@@ -75,9 +75,9 @@ spring.datasource.password=root
 spring.datasource.url - Tato část konfigurace definuje připojení k databázi PostgreSQL. Aplikace se připojuje
 k databázi pma_project běžící lokálně na standardním portu 5432. Pokud jste provedli standardní instalaci a vytvořili databázi s názvem pma_project, tak by mělo vše fungovat validně a nic není potřeba měnit
 
-spring.datasource.username - zde se nastavuje uživatélské jméno pro připoojení k databázi, já mám username postgres, pokud máte jiné je potřeba změnit, jinak se aplikace nespustí
+spring.datasource.username - zde se nastavuje uživatélské jméno pro připojení k databázi, já mám username postgres, pokud máte jiné je potřeba změnit, jinak se aplikace nespustí
 
-spring.datasource.password= zde se nastavuje heslo pro pro pripojeni k databázi, já mám password root, pokud máte jiné je potřeba změnit, jinak se aplikace nespustí
+spring.datasource.password= zde se nastavuje heslo pro pro připojení k databázi, já mám password root, pokud máte jiné je potřeba změnit, jinak se aplikace nespustí
 
 Takto by konfigurace pro spuštění měla stačit.
 
