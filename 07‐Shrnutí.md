@@ -8,8 +8,7 @@ V průběhu dokumentace byly postupně popsány klíčové části aplikace, od 
 
 ## Přínos zvoleného technologického řešení
 
-Použití React Native umožnilo vytvářet jednu kódovou základnu pro více platforem, což vedlo k efektivnějšímu vývoji a jednodušší údržbě aplikace. Framework Expo významně zjednodušil konfiguraci projektu a práci s nativními funkcemi zařízení, což bylo výhodné zejména v kontextu semestrálního projektu s omezeným časovým prostorem.
-
+Použití React Native umožnilo vytvářet jednu kódovou základnu pro více platforem, což vedlo k efektivnějšímu vývoji.
 Zvolený přístup zároveň ukazuje, že vedle nativního vývoje v Android Studiu existují alternativní a v praxi hojně využívané technologie, které jsou schopny nabídnout srovnatelnou funkcionalitu při nižší složitosti implementace.
 
 ---
