@@ -83,7 +83,7 @@ Axios umožňuje tyto situace jednoduše zachytit a vhodně na ně reagovat. Nas
 
 Díky správnému zpracování chyb je možné uživateli zobrazit srozumitelnou chybovou hlášku a zachovat stabilitu aplikace.
 
-##Výhody oddělení API logiky od UI
+## Výhody oddělení API logiky od UI
 
 Oddělení logiky komunikace s backendem od uživatelského rozhraní přináší několik výhod:
 
